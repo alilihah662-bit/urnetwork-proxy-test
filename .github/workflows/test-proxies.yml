@@ -6,7 +6,7 @@ on:
     # Every 30 minutes, at :15 and :45 UTC. The hourly refresh (running at
     # :31 CST) reads results/latest.json, so a run shortly before it keeps
     # the result fresh even if one scheduled run is delayed.
-    - cron: '15,45 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
 
 permissions:
