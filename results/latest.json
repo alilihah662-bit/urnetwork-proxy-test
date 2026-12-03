@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-02T23:32:11Z",
+  "time": "2026-12-03T00:33:14Z",
   "results": [
     {
       "name": "URnetwork-US-Atlanta-34",
-      "ok": true,
-      "exit_ip": "23.124.119.243"
+      "ok": false,
+      "error": "curl rc=28"
     }
   ]
 }
