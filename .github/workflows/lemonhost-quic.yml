@@ -1,0 +1,37 @@
+name: LemonHost QUIC check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install aioquic
+        run: pip install aioquic
+      - name: QUIC probe
+        run: |
+          cat > probe.py <<'PYEOF'
+          import asyncio, ssl, sys
+          from aioquic.asyncio import connect
+          from aioquic.quic.configuration import QuicConfiguration
+
+          async def main():
+              cfg = QuicConfiguration(is_client=True, alpn_protocols=["h3"])
+              cfg.verify_mode = ssl.CERT_NONE
+              cfg.server_name = "lemonhost-hy2"
+              try:
+                  async with connect("38.135.179.15", 10214, configuration=cfg) as proto:
+                      print("QUIC_HANDSHAKE_OK")
+                      await asyncio.sleep(1)
+              except Exception as e:
+                  print("QUIC_RESULT:", type(e).__name__, str(e)[:200])
+
+          asyncio.run(main())
+          PYEOF
+          timeout 30 python probe.py || echo "PROBE_TIMEOUT_OR_ERROR"
