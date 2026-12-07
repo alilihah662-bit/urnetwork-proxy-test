@@ -1,0 +1,40 @@
+name: Altare asd QUIC probe
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install aioquic
+      - name: QUIC handshake probe
+        run: |
+          python3 - <<'PY'
+          import asyncio, socket, ssl
+          from aioquic.asyncio import connect
+          from aioquic.quic.configuration import QuicConfiguration
+
+          HOST = "asd.go.tryaltare.ai"
+          PORT = 25084
+          try:
+              ip = socket.gethostbyname(HOST)
+              print(f"RESOLVED {HOST} -> {ip}")
+          except Exception as e:
+              print(f"RESOLVE_FAILED {e}")
+              raise SystemExit(1)
+
+          async def main():
+              cfg = QuicConfiguration(is_client=True, alpn_protocols=["h3"])
+              cfg.verify_mode = ssl.CERT_NONE
+              cfg.server_name = HOST
+              try:
+                  async with connect(ip, PORT, configuration=cfg) as proto:
+                      await asyncio.sleep(1)
+                      print("QUIC_HANDSHAKE_OK")
+              except Exception as e:
+                  print(f"QUIC_RESULT PROBE_TIMEOUT_OR_ERROR {type(e).__name__}: {e}")
+
+          asyncio.run(main())
+          PY
