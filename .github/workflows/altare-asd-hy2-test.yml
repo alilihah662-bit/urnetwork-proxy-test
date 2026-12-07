@@ -28,6 +28,8 @@ jobs:
               'tls': {'sni': p['sni'], 'insecure': True},
               'socks5': {'listen': '127.0.0.1:1080'},
           }
+          if p.get('obfs'):
+              cfg['obfs'] = {'type': p['obfs'], 'salamander': {'password': p['obfs-password']}}
           yaml.safe_dump(cfg, open('client.yaml', 'w'))
           print('client config written for', p['server'], p['port'])
           PY
