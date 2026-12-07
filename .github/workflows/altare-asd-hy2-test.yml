@@ -1,0 +1,44 @@
+name: Altare asd hy2 client test
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Download hysteria client
+        run: |
+          curl -fsSL -o hysteria https://github.com/apernet/hysteria/releases/download/app%2Fv2.6.1/hysteria-linux-amd64
+          chmod +x hysteria
+      - name: Build client config from subscription
+        env:
+          ASD_CLASH_URL: ${{ secrets.ASD_CLASH_URL }}
+        run: |
+          curl -fsSL "$ASD_CLASH_URL" -o sub.yaml
+          python3 - <<'PY'
+          import yaml
+          d = yaml.safe_load(open('sub.yaml'))
+          p = [x for x in d['proxies'] if x['name'] == 'altare-asd'][0]
+          cfg = {
+              'server': f"{p['server']}:{p['port']}",
+              'auth': p['password'],
+              'tls': {'sni': p['sni'], 'insecure': True},
+              'socks5': {'listen': '127.0.0.1:1080'},
+          }
+          yaml.safe_dump(cfg, open('client.yaml', 'w'))
+          print('client config written for', p['server'], p['port'])
+          PY
+      - name: Test through hy2
+        run: |
+          ./hysteria client -c client.yaml > hy2.log 2>&1 &
+          sleep 6
+          cat hy2.log
+          if IP=$(curl -s --max-time 20 --socks5-hostname 127.0.0.1:1080 https://api.ipify.org); then
+            echo "HY2_TEST_OK exit_ip=$IP"
+          else
+            echo "HY2_TEST_FAIL"
+            cat hy2.log
+          fi
