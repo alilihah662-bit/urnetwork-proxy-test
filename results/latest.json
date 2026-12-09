@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-09T18:45:31Z",
+  "time": "2026-12-09T18:50:14Z",
   "results": [
     {
-      "name": "URnetwork-US-SaltLakeCity-50",
+      "name": "URnetwork-US-Atlanta-51",
       "ok": true,
-      "exit_ip": "74.63.204.52"
+      "exit_ip": "50.116.45.207"
     }
   ]
 }
