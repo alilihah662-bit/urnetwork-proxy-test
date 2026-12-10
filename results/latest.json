@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-10T02:24:10Z",
+  "time": "2026-12-10T02:29:28Z",
   "results": [
     {
       "name": "URnetwork-US-Sherman-55",
-      "ok": true,
-      "exit_ip": "69.92.213.131"
+      "ok": false,
+      "error": "bad response"
     },
     {
-      "name": "URnetwork-US-SullivansIsland-56",
+      "name": "URnetwork-US-Hamilton-57",
       "ok": true,
-      "exit_ip": "76.239.36.24"
+      "exit_ip": "192.228.52.190"
     }
   ]
 }
