@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-10T01:53:50Z",
+  "time": "2026-12-10T01:57:16Z",
   "results": [
     {
-      "name": "URnetwork-US-OklahomaCity-54",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-Sherman-55",
+      "ok": true,
+      "exit_ip": "69.92.213.131"
     }
   ]
 }
