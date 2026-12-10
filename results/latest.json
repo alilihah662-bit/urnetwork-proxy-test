@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-10T21:49:21Z",
+  "time": "2026-12-10T21:53:06Z",
   "results": [
     {
-      "name": "URnetwork-US-Powell-63",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-Atlanta-64",
+      "ok": true,
+      "exit_ip": "139.177.201.246"
     },
     {
       "name": "URnetwork-US-Hamilton-57",
