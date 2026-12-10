@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-10T01:49:04Z",
+  "time": "2026-12-10T01:53:50Z",
   "results": [
     {
-      "name": "URnetwork-US-Katy-53",
-      "ok": true,
-      "exit_ip": "98.57.173.143"
+      "name": "URnetwork-US-OklahomaCity-54",
+      "ok": false,
+      "error": "curl rc=28"
     }
   ]
 }
