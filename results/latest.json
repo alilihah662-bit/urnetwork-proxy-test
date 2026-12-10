@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-10T10:32:57Z",
+  "time": "2026-12-10T10:38:01Z",
   "results": [
     {
-      "name": "URnetwork-US-Caldwell-58",
-      "ok": false,
-      "error": "bad response"
+      "name": "URnetwork-US-SaltLakeCity-59",
+      "ok": true,
+      "exit_ip": "74.63.204.52"
     },
     {
       "name": "URnetwork-US-Hamilton-57",
