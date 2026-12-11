@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-11T16:09:54Z",
+  "time": "2026-12-11T16:15:26Z",
   "results": [
     {
       "name": "URnetwork-US-Harrisville-92",
@@ -7,9 +7,9 @@
       "exit_ip": "144.172.93.239"
     },
     {
-      "name": "URnetwork-US-Lincoln-93",
+      "name": "URnetwork-US-Canaan-95",
       "ok": true,
-      "exit_ip": "198.44.31.7"
+      "exit_ip": "107.150.7.48"
     }
   ]
 }
