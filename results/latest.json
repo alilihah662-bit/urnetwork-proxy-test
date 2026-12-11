@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-11T18:03:12Z",
+  "time": "2026-12-11T18:24:02Z",
   "results": [
     {
-      "name": "URnetwork-US-US-110",
+      "name": "URnetwork-US-LanhamSeabrook-110",
       "ok": true,
       "exit_ip": "109.175.204.86"
     },
     {
-      "name": "URnetwork-US-Dallas-109",
-      "ok": true,
-      "exit_ip": "167.17.49.36"
+      "name": "URnetwork-US-Leesburg-111",
+      "ok": false,
+      "error": "curl rc=28"
     }
   ]
 }
