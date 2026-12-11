@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-11T14:49:41Z",
+  "time": "2026-12-11T14:58:57Z",
   "results": [
     {
-      "name": "URnetwork-US-Atlanta-81",
+      "name": "URnetwork-US-Oscoda-83",
       "ok": false,
       "error": "curl rc=28"
     },
     {
-      "name": "URnetwork-US-Alamo-82",
-      "ok": false,
-      "error": "bad response"
+      "name": "URnetwork-US-Fremont-84",
+      "ok": true,
+      "exit_ip": "96.126.96.82"
     }
   ]
 }
