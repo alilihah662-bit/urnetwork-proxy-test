@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-11T20:46:44Z",
+  "time": "2026-12-11T20:50:28Z",
   "results": [
     {
       "name": "URnetwork-US-Hamilton-119",
@@ -7,9 +7,9 @@
       "exit_ip": "192.228.52.190"
     },
     {
-      "name": "URnetwork-US-Virginia-129",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-Virginia-130",
+      "ok": true,
+      "exit_ip": "170.124.82.86"
     }
   ]
 }
