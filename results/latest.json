@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-11T11:07:33Z",
+  "time": "2026-12-11T11:13:07Z",
   "results": [
     {
-      "name": "URnetwork-US-Ogden-78",
+      "name": "URnetwork-US-SaultSteMarie-79",
       "ok": true,
-      "exit_ip": "45.61.144.213"
+      "exit_ip": "135.148.235.21"
     },
     {
       "name": "URnetwork-US-Hamilton-57",
