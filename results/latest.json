@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-11T16:33:15Z",
+  "time": "2026-12-11T16:48:39Z",
   "results": [
     {
-      "name": "URnetwork-US-Harrisville-92",
+      "name": "URnetwork-US-AuGres-96",
       "ok": false,
       "error": "curl rc=28"
     },
     {
-      "name": "URnetwork-US-Canaan-95",
-      "ok": true,
-      "exit_ip": "107.150.7.48"
+      "name": "URnetwork-US-MountPleasant-97",
+      "ok": false,
+      "error": "curl rc=28"
     }
   ]
 }
