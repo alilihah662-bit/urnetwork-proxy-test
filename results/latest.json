@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-11T14:48:02Z",
+  "time": "2026-12-11T14:49:41Z",
   "results": [
     {
       "name": "URnetwork-US-Atlanta-81",
@@ -9,7 +9,7 @@
     {
       "name": "URnetwork-US-Alamo-82",
       "ok": false,
-      "error": "curl rc=28"
+      "error": "bad response"
     }
   ]
 }
