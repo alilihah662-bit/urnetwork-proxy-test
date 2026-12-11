@@ -1,13 +1,13 @@
 {
-  "time": "2026-12-11T18:01:16Z",
+  "time": "2026-12-11T18:03:12Z",
   "results": [
     {
-      "name": "URnetwork-US-Rawlins-108",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-US-110",
+      "ok": true,
+      "exit_ip": "109.175.204.86"
     },
     {
-      "name": "URnetwork-US-US-109",
+      "name": "URnetwork-US-Dallas-109",
       "ok": true,
       "exit_ip": "167.17.49.36"
     }
