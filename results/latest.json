@@ -1,13 +1,13 @@
 {
-  "time": "2026-12-11T19:25:29Z",
+  "time": "2026-12-11T19:37:41Z",
   "results": [
     {
-      "name": "URnetwork-US-Hamilton-112",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-Hamilton-119",
+      "ok": true,
+      "exit_ip": "192.228.52.190"
     },
     {
-      "name": "URnetwork-US-LasVegas-118",
+      "name": "URnetwork-US-LosAngeles-120",
       "ok": false,
       "error": "curl rc=28"
     }
