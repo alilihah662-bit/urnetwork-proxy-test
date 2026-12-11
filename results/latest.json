@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-11T17:17:43Z",
+  "time": "2026-12-11T17:34:16Z",
   "results": [
     {
       "name": "URnetwork-US-Poolesville-100",
-      "ok": true,
-      "exit_ip": "129.80.177.30"
+      "ok": false,
+      "error": "curl rc=28"
     },
     {
       "name": "URnetwork-US-HillCity-101",
-      "ok": true,
-      "exit_ip": "204.89.181.0"
+      "ok": false,
+      "error": "curl rc=28"
     }
   ]
 }
