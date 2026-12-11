@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-11T17:40:23Z",
+  "time": "2026-12-11T17:46:42Z",
   "results": [
     {
-      "name": "URnetwork-US-Turner-102",
+      "name": "URnetwork-US-Durham-104",
       "ok": true,
-      "exit_ip": "91.110.232.30"
+      "exit_ip": "38.45.71.92"
     },
     {
-      "name": "URnetwork-US-Congress-103",
+      "name": "URnetwork-US-Fremont-105",
       "ok": true,
-      "exit_ip": "50.117.3.131"
+      "exit_ip": "50.116.13.215"
     }
   ]
 }
