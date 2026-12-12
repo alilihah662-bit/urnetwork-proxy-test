@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-12T13:48:27Z",
+  "time": "2026-12-12T14:05:58Z",
   "results": [
     {
       "name": "URnetwork-US-Douglas-165",
@@ -7,9 +7,9 @@
       "error": "curl rc=28"
     },
     {
-      "name": "URnetwork-US-US-166",
+      "name": "URnetwork-US-Hamilton-167",
       "ok": true,
-      "exit_ip": "37.203.168.171"
+      "exit_ip": "192.228.52.190"
     }
   ]
 }
