@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-12T10:32:12Z",
+  "time": "2026-12-12T11:33:15Z",
   "results": [
     {
       "name": "URnetwork-US-Edgewater-155",
-      "ok": true,
-      "exit_ip": "184.96.131.211"
+      "ok": false,
+      "error": "curl rc=28"
     },
     {
       "name": "URnetwork-US-PalmCoast-153",
