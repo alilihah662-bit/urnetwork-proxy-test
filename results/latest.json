@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-12T14:07:23Z",
+  "time": "2026-12-12T14:32:02Z",
   "results": [
     {
-      "name": "URnetwork-US-Douglas-165",
+      "name": "URnetwork-US-Austin-168",
       "ok": false,
-      "error": "bad response"
+      "error": "curl rc=28"
     },
     {
       "name": "URnetwork-US-Hamilton-167",
