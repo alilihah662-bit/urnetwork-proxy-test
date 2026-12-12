@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-12T13:19:20Z",
+  "time": "2026-12-12T13:48:27Z",
   "results": [
     {
-      "name": "URnetwork-US-PebbleBeach-163",
+      "name": "URnetwork-US-Douglas-165",
       "ok": false,
       "error": "curl rc=28"
     },
     {
-      "name": "URnetwork-US-ValleyStream-164",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-US-166",
+      "ok": true,
+      "exit_ip": "37.203.168.171"
     }
   ]
 }
