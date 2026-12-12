@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-12T14:46:36Z",
+  "time": "2026-12-12T14:58:24Z",
   "results": [
     {
-      "name": "URnetwork-US-Rockport-169",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-PalmCoast-170",
+      "ok": true,
+      "exit_ip": "97.103.83.34"
     },
     {
-      "name": "URnetwork-US-Hamilton-167",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-Azusa-171",
+      "ok": true,
+      "exit_ip": "24.205.187.51"
     }
   ]
 }
