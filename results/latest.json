@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-13T18:33:40Z",
+  "time": "2026-12-13T19:54:52Z",
   "results": [
     {
-      "name": "URnetwork-US-Denver-180",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-Spur-220",
+      "ok": true,
+      "exit_ip": "162.253.42.59"
     },
     {
       "name": "URnetwork-US-FoothillRanch-215",
