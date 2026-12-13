@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-13T19:56:44Z",
+  "time": "2026-12-13T20:34:30Z",
   "results": [
     {
-      "name": "URnetwork-US-Spur-220",
+      "name": "URnetwork-US-SanAntonio-228",
       "ok": true,
-      "exit_ip": "162.253.42.59"
+      "exit_ip": "198.34.96.80"
     },
     {
       "name": "URnetwork-US-FoothillRanch-215",
