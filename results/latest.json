@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-14T02:33:14Z",
+  "time": "2026-12-14T05:38:13Z",
   "results": [
     {
       "name": "URnetwork-US-Havertown-229",
@@ -8,8 +8,8 @@
     },
     {
       "name": "URnetwork-US-Crosbyton-239",
-      "ok": true,
-      "exit_ip": "23.136.172.186"
+      "ok": false,
+      "error": "curl rc=28"
     }
   ]
 }
