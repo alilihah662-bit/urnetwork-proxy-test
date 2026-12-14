@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-13T22:33:24Z",
+  "time": "2026-12-14T01:05:05Z",
   "results": [
     {
       "name": "URnetwork-US-Havertown-229",
@@ -7,9 +7,9 @@
       "exit_ip": "98.115.41.228"
     },
     {
-      "name": "URnetwork-US-FoothillRanch-215",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-SanJosegeoname-235",
+      "ok": true,
+      "exit_ip": "192.9.150.13"
     }
   ]
 }
