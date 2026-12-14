@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-14T07:45:31Z",
+  "time": "2026-12-14T07:47:22Z",
   "results": [
     {
       "name": "URnetwork-US-SanSimeon-263",
-      "ok": false,
-      "error": "curl rc=28"
+      "ok": true,
+      "exit_ip": "73.151.134.212"
     },
     {
       "name": "URnetwork-US-Sasabe-265",
