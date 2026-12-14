@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-14T06:11:21Z",
+  "time": "2026-12-14T07:03:08Z",
   "results": [
     {
-      "name": "URnetwork-US-Whiteface-252",
+      "name": "URnetwork-US-SaltLakeCity-258",
       "ok": true,
-      "exit_ip": "185.126.158.25"
+      "exit_ip": "74.63.204.78"
     },
     {
-      "name": "URnetwork-US-Winthrop-256",
+      "name": "URnetwork-US-HuntingtonPark-262",
       "ok": true,
-      "exit_ip": "172.56.196.244"
+      "exit_ip": "136.0.39.124"
     }
   ]
 }
