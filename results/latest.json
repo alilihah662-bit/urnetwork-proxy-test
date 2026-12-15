@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-15T09:33:19Z",
+  "time": "2026-12-15T09:48:02Z",
   "results": [
     {
-      "name": "URnetwork-US-Ely-281",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-Dallas-313",
+      "ok": true,
+      "exit_ip": "162.253.42.28"
     },
     {
       "name": "URnetwork-US-Haymarket-297",
