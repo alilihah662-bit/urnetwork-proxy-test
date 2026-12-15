@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-15T22:32:43Z",
+  "time": "2026-12-15T22:51:11Z",
   "results": [
     {
-      "name": "URnetwork-US-OklahomaCity-354",
-      "ok": true,
-      "exit_ip": "99.95.60.188"
+      "name": "URnetwork-US-OakLawn-360",
+      "ok": false,
+      "error": "curl rc=28"
     },
     {
       "name": "URnetwork-US-Clarksville-356",
