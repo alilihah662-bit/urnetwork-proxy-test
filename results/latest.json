@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-15T23:04:08Z",
+  "time": "2026-12-15T23:04:55Z",
   "results": [
     {
       "name": "URnetwork-US-Austin-362",
@@ -8,8 +8,8 @@
     },
     {
       "name": "URnetwork-US-Clarksville-356",
-      "ok": false,
-      "error": "curl rc=28"
+      "ok": true,
+      "exit_ip": "99.65.45.241"
     }
   ]
 }
