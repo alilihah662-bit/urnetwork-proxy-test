@@ -22,6 +22,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Run proxy test
         env:
           GIST_RAW_URL: ${{ secrets.GIST_RAW_URL }}
@@ -32,4 +34,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add results/latest.json
           git diff --cached --quiet || git commit -m "Update proxy test results"
-          git push
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && break
+            sleep 5
+          done
