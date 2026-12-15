@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-15T08:32:11Z",
+  "time": "2026-12-15T09:18:02Z",
   "results": [
     {
       "name": "URnetwork-US-Ely-281",
@@ -7,9 +7,9 @@
       "exit_ip": "73.202.47.59"
     },
     {
-      "name": "URnetwork-US-Hawthorne-285",
+      "name": "URnetwork-US-Haymarket-297",
       "ok": true,
-      "exit_ip": "216.219.90.54"
+      "exit_ip": "96.241.63.243"
     }
   ]
 }
