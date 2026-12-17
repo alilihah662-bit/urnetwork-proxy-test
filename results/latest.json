@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-17T19:46:21Z",
+  "time": "2026-12-17T19:51:22Z",
   "results": [
     {
       "name": "URnetwork-US-CanyonCountry-370",
@@ -7,7 +7,7 @@
       "exit_ip": "76.91.216.99"
     },
     {
-      "name": "URnetwork-US-Yucaipa-368",
+      "name": "URnetwork-US-Indianapolis-372",
       "ok": false,
       "error": "curl rc=28"
     }
