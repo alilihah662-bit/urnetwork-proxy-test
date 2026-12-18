@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-18T20:32:17Z",
+  "time": "2026-12-18T23:38:56Z",
   "results": [
     {
-      "name": "URnetwork-US-StLouis-404",
+      "name": "URnetwork-US-BocaRaton-415",
       "ok": true,
-      "exit_ip": "23.164.56.52"
+      "exit_ip": "68.252.22.241"
     },
     {
       "name": "URnetwork-US-Sacramento-399",
