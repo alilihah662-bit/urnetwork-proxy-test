@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-19T22:16:13Z",
+  "time": "2026-12-19T22:51:18Z",
   "results": [
     {
-      "name": "URnetwork-US-Plano-468",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-Merion-501",
+      "ok": true,
+      "exit_ip": "98.115.41.228"
     },
     {
-      "name": "URnetwork-US-Mountainair-482",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-CedarLake-492",
+      "ok": true,
+      "exit_ip": "73.51.0.102"
     }
   ]
 }
