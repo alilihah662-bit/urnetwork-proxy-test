@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-19T21:28:04Z",
+  "time": "2026-12-19T21:42:57Z",
   "results": [
     {
-      "name": "URnetwork-US-HuntingtonBeach-441",
-      "ok": false,
-      "error": "bad response"
+      "name": "URnetwork-US-Plano-468",
+      "ok": true,
+      "exit_ip": "65.50.136.66"
     },
     {
       "name": "URnetwork-US-BocaRaton-461",
-      "ok": true,
-      "exit_ip": "68.252.22.241"
+      "ok": false,
+      "error": "bad response"
     }
   ]
 }
