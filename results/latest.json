@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-19T02:33:22Z",
+  "time": "2026-12-19T02:51:17Z",
   "results": [
     {
-      "name": "URnetwork-US-BocaRaton-415",
+      "name": "URnetwork-US-Mountainair-417",
       "ok": false,
       "error": "curl rc=28"
     },
     {
       "name": "URnetwork-US-Sacramento-399",
-      "ok": true,
-      "exit_ip": "98.255.254.145"
+      "ok": false,
+      "error": "curl rc=28"
     }
   ]
 }
