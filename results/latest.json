@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-19T11:43:26Z",
+  "time": "2026-12-19T11:45:02Z",
   "results": [
     {
-      "name": "URnetwork-US-Coronado-432",
-      "ok": false,
-      "error": "bad response"
+      "name": "URnetwork-US-AmericanFork-434",
+      "ok": true,
+      "exit_ip": "100.38.8.70"
     },
     {
       "name": "URnetwork-US-Alto-433",
