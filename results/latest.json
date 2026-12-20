@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-20T04:34:25Z",
+  "time": "2026-12-20T05:49:24Z",
   "results": [
     {
-      "name": "URnetwork-US-Aspermont-521",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-Stockton-531",
+      "ok": true,
+      "exit_ip": "98.255.254.145"
     },
     {
-      "name": "URnetwork-US-Alto-513",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-Raleigh-543",
+      "ok": true,
+      "exit_ip": "136.61.22.225"
     }
   ]
 }
