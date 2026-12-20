@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-20T08:34:18Z",
+  "time": "2026-12-20T09:52:34Z",
   "results": [
     {
       "name": "URnetwork-US-Stockton-531",
@@ -7,9 +7,9 @@
       "exit_ip": "98.255.254.145"
     },
     {
-      "name": "URnetwork-US-Raleigh-543",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-Dallas-573",
+      "ok": true,
+      "exit_ip": "198.34.96.74"
     }
   ]
 }
