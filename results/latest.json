@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-20T18:33:02Z",
+  "time": "2026-12-20T18:48:44Z",
   "results": [
     {
       "name": "URnetwork-US-Huntley-607",
-      "ok": true,
-      "exit_ip": "73.51.0.102"
+      "ok": false,
+      "error": "curl rc=28"
     },
     {
       "name": "URnetwork-US-Dallas-599",
-      "ok": true,
-      "exit_ip": "198.34.96.71"
+      "ok": false,
+      "error": "curl rc=28"
     }
   ]
 }
