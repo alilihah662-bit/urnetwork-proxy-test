@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-20T20:32:56Z",
+  "time": "2026-12-20T21:20:35Z",
   "results": [
     {
-      "name": "URnetwork-US-Buffalo-617",
+      "name": "URnetwork-US-Cornelius-625",
       "ok": true,
-      "exit_ip": "23.94.147.71"
+      "exit_ip": "99.190.44.223"
     },
     {
-      "name": "URnetwork-US-Dallas-620",
+      "name": "URnetwork-US-SneadsFerry-629",
       "ok": true,
-      "exit_ip": "198.34.96.74"
+      "exit_ip": "23.136.172.142"
     }
   ]
 }
