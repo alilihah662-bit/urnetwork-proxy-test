@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-20T12:58:10Z",
+  "time": "2026-12-20T13:00:06Z",
   "results": [
     {
       "name": "URnetwork-US-Stockton-531",
-      "ok": false,
-      "error": "curl rc=28"
+      "ok": true,
+      "exit_ip": "98.255.254.145"
     },
     {
       "name": "URnetwork-US-Tukwila-597",
