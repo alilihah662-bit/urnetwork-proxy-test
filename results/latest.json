@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-20T02:55:24Z",
+  "time": "2026-12-20T03:15:31Z",
   "results": [
     {
       "name": "URnetwork-US-Hutchinson-504",
@@ -7,9 +7,9 @@
       "error": "curl rc=28"
     },
     {
-      "name": "URnetwork-US-Davidson-508",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-Alto-513",
+      "ok": true,
+      "exit_ip": "198.34.96.62"
     }
   ]
 }
