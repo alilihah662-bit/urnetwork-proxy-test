@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-20T15:37:30Z",
+  "time": "2026-12-20T15:48:21Z",
   "results": [
     {
-      "name": "URnetwork-US-Stockton-531",
-      "ok": false,
-      "error": "bad response"
+      "name": "URnetwork-US-Spur-602",
+      "ok": true,
+      "exit_ip": "162.253.42.59"
     },
     {
       "name": "URnetwork-US-Dallas-599",
