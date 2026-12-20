@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-20T21:58:26Z",
+  "time": "2026-12-20T22:17:42Z",
   "results": [
     {
       "name": "URnetwork-US-Hesperia-633",
@@ -8,8 +8,8 @@
     },
     {
       "name": "URnetwork-US-TheBronx-634",
-      "ok": true,
-      "exit_ip": "96.224.94.76"
+      "ok": false,
+      "error": "curl rc=28"
     }
   ]
 }
