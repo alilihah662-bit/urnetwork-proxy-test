@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-20T23:32:51Z",
+  "time": "2026-12-20T23:41:40Z",
   "results": [
     {
       "name": "URnetwork-US-Hesperia-633",
@@ -7,9 +7,9 @@
       "exit_ip": "96.41.49.35"
     },
     {
-      "name": "URnetwork-US-Fremont-637",
-      "ok": false,
-      "error": "bad response"
+      "name": "URnetwork-US-PalmCoast-638",
+      "ok": true,
+      "exit_ip": "97.103.83.34"
     }
   ]
 }
