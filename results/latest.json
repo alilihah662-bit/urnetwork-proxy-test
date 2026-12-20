@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-20T16:32:33Z",
+  "time": "2026-12-20T16:57:38Z",
   "results": [
     {
-      "name": "URnetwork-US-Spur-602",
+      "name": "URnetwork-US-Huntley-607",
       "ok": true,
-      "exit_ip": "162.253.42.59"
+      "exit_ip": "73.51.0.102"
     },
     {
       "name": "URnetwork-US-Dallas-599",
