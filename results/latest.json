@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-21T07:49:24Z",
+  "time": "2026-12-21T08:32:30Z",
   "results": [
     {
       "name": "URnetwork-US-Hesperia-633",
-      "ok": true,
-      "exit_ip": "96.41.49.35"
+      "ok": false,
+      "error": "bad response"
     },
     {
       "name": "URnetwork-US-PalmCoast-638",
