@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-21T21:32:29Z",
+  "time": "2026-12-21T21:49:27Z",
   "results": [
     {
-      "name": "URnetwork-US-Roseville-648",
-      "ok": false,
-      "error": "bad response"
+      "name": "URnetwork-US-CanyonCountry-664",
+      "ok": true,
+      "exit_ip": "76.91.216.99"
     },
     {
       "name": "URnetwork-US-WestSacramento-657",
-      "ok": true,
-      "exit_ip": "98.255.254.145"
+      "ok": false,
+      "error": "curl rc=28"
     }
   ]
 }
