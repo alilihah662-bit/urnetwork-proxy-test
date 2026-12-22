@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-22T21:32:19Z",
+  "time": "2026-12-22T21:54:43Z",
   "results": [
     {
-      "name": "URnetwork-US-Fairfax-722",
+      "name": "URnetwork-US-Lynnwood-726",
       "ok": true,
-      "exit_ip": "100.36.152.33"
+      "exit_ip": "67.185.98.194"
     },
     {
       "name": "URnetwork-US-WestSacramento-657",
