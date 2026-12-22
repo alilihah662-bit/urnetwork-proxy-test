@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-22T01:32:21Z",
+  "time": "2026-12-22T02:32:35Z",
   "results": [
     {
       "name": "URnetwork-US-CanyonCountry-664",
-      "ok": true,
-      "exit_ip": "76.91.216.99"
+      "ok": false,
+      "error": "bad response"
     },
     {
       "name": "URnetwork-US-WestSacramento-657",
