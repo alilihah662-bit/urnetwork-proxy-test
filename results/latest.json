@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-22T12:32:29Z",
+  "time": "2026-12-22T13:33:39Z",
   "results": [
     {
       "name": "URnetwork-US-Queens-719",
-      "ok": true,
-      "exit_ip": "96.224.94.76"
+      "ok": false,
+      "error": "curl rc=28"
     },
     {
       "name": "URnetwork-US-WestSacramento-657",
