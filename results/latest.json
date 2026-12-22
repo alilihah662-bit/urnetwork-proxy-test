@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-22T20:32:18Z",
+  "time": "2026-12-22T20:48:31Z",
   "results": [
     {
       "name": "URnetwork-US-Fairfax-722",
-      "ok": true,
-      "exit_ip": "100.36.152.33"
+      "ok": false,
+      "error": "curl rc=28"
     },
     {
       "name": "URnetwork-US-WestSacramento-657",
