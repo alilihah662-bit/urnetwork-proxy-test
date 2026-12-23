@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-23T18:32:27Z",
+  "time": "2026-12-23T19:32:18Z",
   "results": [
     {
       "name": "URnetwork-US-Haymarket-784",
-      "ok": true,
-      "exit_ip": "96.241.63.243"
+      "ok": false,
+      "error": "bad response"
     },
     {
       "name": "URnetwork-US-WestSacramento-657",
