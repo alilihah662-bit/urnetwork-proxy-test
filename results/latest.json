@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-23T01:32:29Z",
+  "time": "2026-12-23T01:47:06Z",
   "results": [
     {
-      "name": "URnetwork-US-Tok-739",
+      "name": "URnetwork-US-Austin-752",
       "ok": true,
-      "exit_ip": "73.202.47.59"
+      "exit_ip": "75.27.133.252"
     },
     {
       "name": "URnetwork-US-WestSacramento-657",
