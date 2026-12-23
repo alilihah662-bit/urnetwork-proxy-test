@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-22T23:32:32Z",
+  "time": "2026-12-23T00:33:26Z",
   "results": [
     {
       "name": "URnetwork-US-Lynnwood-726",
-      "ok": true,
-      "exit_ip": "67.185.98.194"
+      "ok": false,
+      "error": "curl rc=28"
     },
     {
       "name": "URnetwork-US-WestSacramento-657",
