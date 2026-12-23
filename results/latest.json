@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-23T20:32:30Z",
+  "time": "2026-12-23T20:40:54Z",
   "results": [
     {
-      "name": "URnetwork-US-Arvada-786",
-      "ok": false,
-      "error": "bad response"
+      "name": "URnetwork-US-Louisville-787",
+      "ok": true,
+      "exit_ip": "99.65.45.241"
     },
     {
       "name": "URnetwork-US-WestSacramento-657",
