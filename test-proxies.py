@@ -29,7 +29,7 @@ def parse_proxies(yaml_text):
         m_name = re.match(r"(.+)", b)
         m_server = re.search(r"(?m)^\s*server:\s*(\S+)", b)
         m_port = re.search(r"(?m)^\s*port:\s*(\d+)", b)
-        if m_name and m_server and m_port:
+        if m_name and m_server and m_port and m_name.group(1).strip().strip("\"").startswith("URnetwork-US-"):
             # Strip surrounding quotes: YAML names are written as name: "URnetwork-US-..."
             proxies.append({"name": m_name.group(1).strip().strip('"'),
                             "server": m_server.group(1).strip(),
