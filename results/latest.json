@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-26T20:32:34Z",
+  "time": "2026-12-26T21:32:30Z",
   "results": [
     {
       "name": "URnetwork-US-Louisville-827",
@@ -8,8 +8,8 @@
     },
     {
       "name": "URnetwork-US-SaltLakeCity-814",
-      "ok": true,
-      "exit_ip": "136.59.162.175"
+      "ok": false,
+      "error": "bad response"
     }
   ]
 }
