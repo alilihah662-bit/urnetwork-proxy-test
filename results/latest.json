@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-26T21:32:30Z",
+  "time": "2026-12-26T21:50:21Z",
   "results": [
     {
       "name": "URnetwork-US-Louisville-827",
-      "ok": true,
-      "exit_ip": "99.65.45.241"
+      "ok": false,
+      "error": "curl rc=28"
     },
     {
-      "name": "URnetwork-US-SaltLakeCity-814",
-      "ok": false,
-      "error": "bad response"
+      "name": "URnetwork-US-Nashville-841",
+      "ok": true,
+      "exit_ip": "136.58.24.155"
     }
   ]
 }
