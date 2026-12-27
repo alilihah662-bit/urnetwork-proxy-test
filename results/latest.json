@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-27T14:34:51Z",
+  "time": "2026-12-27T15:32:44Z",
   "results": [
     {
       "name": "URnetwork-US-SanAntonio-854",
-      "ok": true,
-      "exit_ip": "99.43.111.226"
+      "ok": false,
+      "error": "bad response"
     },
     {
       "name": "URnetwork-US-Nashville-841",
