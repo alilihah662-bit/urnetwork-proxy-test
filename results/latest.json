@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-28T11:32:58Z",
+  "time": "2026-12-28T11:47:42Z",
   "results": [
     {
       "name": "URnetwork-US-Atlanta-855",
-      "ok": true,
-      "exit_ip": "108.210.182.107"
+      "ok": false,
+      "error": "curl rc=28"
     },
     {
-      "name": "URnetwork-US-SanAntonio-870",
+      "name": "URnetwork-US-Nashville-871",
       "ok": true,
-      "exit_ip": "99.43.111.226"
+      "exit_ip": "136.58.24.155"
     }
   ]
 }
