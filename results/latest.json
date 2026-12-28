@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-28T12:33:59Z",
+  "time": "2026-12-28T12:45:45Z",
   "results": [
     {
-      "name": "URnetwork-US-Charlotte-872",
+      "name": "URnetwork-US-Atlanta-873",
       "ok": true,
-      "exit_ip": "74.219.15.116"
+      "exit_ip": "108.210.182.107"
     },
     {
       "name": "URnetwork-US-Nashville-871",
