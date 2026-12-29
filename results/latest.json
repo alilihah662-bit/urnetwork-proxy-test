@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-29T10:33:19Z",
+  "time": "2026-12-29T10:43:27Z",
   "results": [
     {
-      "name": "URnetwork-US-Norwood-874",
-      "ok": false,
-      "error": "curl rc=28"
+      "name": "URnetwork-US-SanAntonio-875",
+      "ok": true,
+      "exit_ip": "99.43.111.226"
     },
     {
       "name": "URnetwork-US-Nashville-871",
