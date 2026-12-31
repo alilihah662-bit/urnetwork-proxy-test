@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-31T06:32:21Z",
+  "time": "2026-12-31T07:32:29Z",
   "results": [
     {
       "name": "URnetwork-US-Greensboro-880",
-      "ok": true,
-      "exit_ip": "108.231.200.11"
+      "ok": false,
+      "error": "bad response"
     },
     {
       "name": "URnetwork-US-Nashville-871",
