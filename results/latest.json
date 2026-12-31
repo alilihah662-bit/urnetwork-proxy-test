@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-31T22:32:14Z",
+  "time": "2026-12-31T22:43:12Z",
   "results": [
     {
       "name": "URnetwork-US-Atlanta-887",
@@ -7,9 +7,9 @@
       "exit_ip": "23.127.146.122"
     },
     {
-      "name": "URnetwork-US-Phoenixville-888",
+      "name": "URnetwork-US-WestJordan-913",
       "ok": true,
-      "exit_ip": "74.109.15.240"
+      "exit_ip": "136.59.162.175"
     }
   ]
 }
