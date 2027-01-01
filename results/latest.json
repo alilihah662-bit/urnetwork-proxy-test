@@ -1,5 +1,5 @@
 {
-  "time": "2027-01-01T20:32:15Z",
+  "time": "2027-01-01T21:32:18Z",
   "results": [
     {
       "name": "URnetwork-US-OrlandPark-918",
@@ -8,8 +8,8 @@
     },
     {
       "name": "URnetwork-US-WestJordan-913",
-      "ok": true,
-      "exit_ip": "136.59.162.175"
+      "ok": false,
+      "error": "bad response"
     }
   ]
 }
