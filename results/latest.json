@@ -1,5 +1,5 @@
 {
-  "time": "2027-01-02T02:37:56Z",
+  "time": "2027-01-02T02:40:49Z",
   "results": [
     {
       "name": "URnetwork-US-OrlandPark-918",
@@ -7,9 +7,9 @@
       "exit_ip": "73.73.32.9"
     },
     {
-      "name": "URnetwork-US-SaltLakeCity-928",
-      "ok": false,
-      "error": "bad response"
+      "name": "URnetwork-US-Shepherdsville-929",
+      "ok": true,
+      "exit_ip": "173.184.104.157"
     }
   ]
 }
